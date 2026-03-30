@@ -1,0 +1,37 @@
+{
+  "name": "@tomopay/gateway",
+  "version": "0.1.1",
+  "description": "Tomopay payment gateway for MCP servers — monetize your tools with one wrapper",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": ["mcp", "payments", "x402", "mpp", "stripe", "agentic", "ai-agents"],
+  "author": "Quinn Ye",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/tomopay/gateway.git" },
+  "homepage": "https://github.com/tomopay/gateway#readme",
+  "bugs": { "url": "https://github.com/tomopay/gateway/issues" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "@noble/hashes": "^2.0.1",
+    "better-sqlite3": "^12.8.0",
+    "express": "^5.2.1",
+    "stripe": "^21.0.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}
